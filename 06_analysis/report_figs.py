@@ -1,5 +1,4 @@
-# Figures for the three analysis reports (best | zs | fs), drawn in the style of the Substantive report:
-# short plot titles, legends outside the plotting area, same palette, at most two panels side by side.
+# Figures for the three analysis reports (best | zs | fs):
 # Usage (project root): python 06_analysis/report_figs.py best|zs|fs
 #   best : Mistral zero-shot sentiment + Mistral few-shot frame; Qwen few-shot as cross-check
 #   zs   : Mistral zero-shot, both tiers; Qwen zero-shot as cross-check
