@@ -55,8 +55,7 @@ Run every script from the repository root.
 | 7 | `07_reports/verify3.py`, `07_reports/verify_final.py` | Recompute key numbers from the CSVs independently and check them against the report text | check log |
 
 `<s>` is the prompt setting: `best` (Mistral zero-shot sentiment + few-shot frame, the main analysis), `zs` (all
-zero-shot) or `fs` (all few-shot). Every number in the report text is read from the JSON files, and the text scripts
-stop with an error if a ranking or significance claim no longer holds.
+zero-shot) or `fs` (all few-shot).
 
 ### Reproducing the reports
 
@@ -82,7 +81,7 @@ python 07_reports/verify_final.py Final_Report.docx
   and Catalan posts. The script is kept as it was run so that it reproduces the dataset used in the reports.
 - **Unparsable raw rows are skipped** when the raw CSV is loaded (`on_bad_lines="skip"`).
 - **Data collection.** The TikTok data were collected by Dr. Anna-Carolina Haensch with the TikTok Research API:
-  18 hashtags, nine two-day query windows (1–2 March to 26–27 April 2026) and two whole-month queries.
+  18 hashtags, nine two-day query windows (1-2 March to 26–27 April 2026) and two whole-month queries.
   `tiktok_collection_example.py` was written at the start of the project to test the API calls and is not the query
   set used for the final data.
 - **DeepSeek-R1 is partial:** 2,700 videos zero-shot and 3,000 few-shot.
